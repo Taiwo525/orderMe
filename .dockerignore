@@ -1,0 +1,10 @@
+target/
+.git/
+.idea/
+*.iml
+*.log
+.DS_Store
+.env
+*.md
+docker-compose.yml
+Dockerfile
